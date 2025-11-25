@@ -1,0 +1,312 @@
+[gd_scene load_steps=6 format=3 uid="uid://bqv82nf8dcwbm"]
+
+[ext_resource type="Script" uid="uid://bcol3jnplp3ra" path="res://charater_2d.gd" id="1_wf07u"]
+
+[sub_resource type="Animation" id="Animation_a6jo4"]
+resource_name = "idle"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/root:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(72, 89), Vector2(72, 89)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/root/arm_L_bone:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.10769, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/root/arm_R_bone:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.502843, 0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/root/leg_L_bone:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/root/leg_R_bone:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_orf3e"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/root:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(72, 89)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/root/arm_L_bone:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/root/arm_R_bone:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/root/leg_L_bone:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/root/leg_R_bone:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Skeleton2D/root:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ojcyp"]
+resource_name = "walk"
+loop_mode = 1
+step = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/root/leg_L_bone:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.231091, 0.250099, -0.231091]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Skeleton2D/root/leg_R_bone:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.333294, -0.251717, 0.333294]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Skeleton2D/root/arm_L_bone:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.623724, -1.43374, -0.623724]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Skeleton2D/root/arm_R_bone:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.607305, 1.76995, 0.607305]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Skeleton2D/root:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(72, 89), Vector2(72, 79), Vector2(72, 89)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Skeleton2D/root:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.0181798, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mgi4i"]
+_data = {
+&"RESET": SubResource("Animation_orf3e"),
+&"idle": SubResource("Animation_a6jo4"),
+&"walk": SubResource("Animation_ojcyp")
+}
+
+[node name="Charater2D" type="Node2D"]
+position = Vector2(400, 300)
+script = ExtResource("1_wf07u")
+
+[node name="Torso" type="Polygon2D" parent="."]
+position = Vector2(134, 113)
+color = Color(0.482353, 1, 1, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-107, -65, -10, -67, -7, 43, -104, 41)
+uv = PackedVector2Array(-107, -65, -10, -67, -7, 43, -104, 41)
+bones = ["root", PackedFloat32Array(0.5, 0.5, 0.5, 0.5), "root/head_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_R_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_R_bone", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Head" type="Polygon2D" parent="."]
+position = Vector2(134, 81)
+color = Color(0.415686, 0.266667, 1, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-89, -67, -38, -66, -39, -33, -89, -35)
+uv = PackedVector2Array(-89, -67, -38, -66, -39, -33, -89, -35)
+bones = ["root", PackedFloat32Array(0, 0, 0, 0), "root/head_bone", PackedFloat32Array(0.5, 0.5, 0.5, 0.5), "root/arm_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_R_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_R_bone", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Arm_L" type="Polygon2D" parent="."]
+position = Vector2(82, 119)
+color = Color(0.513726, 0.482353, 1, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-117, -32, -53, -41, -51, -24, -114, -12)
+uv = PackedVector2Array(-117, -32, -53, -41, -51, -24, -114, -12)
+bones = ["root", PackedFloat32Array(0, 0, 0, 0), "root/head_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_L_bone", PackedFloat32Array(0.5, 0.5, 0.5, 0.5), "root/arm_R_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_R_bone", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Arm_R" type="Polygon2D" parent="."]
+position = Vector2(196, 100)
+color = Color(0.447059, 0.435294, 1, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-78, -26, -17, -37, -14, -21, -73, -8)
+uv = PackedVector2Array(-78, -26, -17, -37, -14, -21, -73, -8)
+bones = ["root", PackedFloat32Array(0, 0, 0, 0), "root/head_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_R_bone", PackedFloat32Array(0.5, 0.5, 0.5, 0.5), "root/leg_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_R_bone", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Leg_L" type="Polygon2D" parent="."]
+position = Vector2(163, 187)
+color = Color(1, 1, 0.517647, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-120, -36, -120, 20, -97, 23, -96, -34)
+uv = PackedVector2Array(-120, -36, -120, 20, -97, 23, -96, -34)
+bones = ["root", PackedFloat32Array(0, 0, 0, 0), "root/head_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_R_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_L_bone", PackedFloat32Array(0.5, 0.5, 0.5, 0.5), "root/leg_R_bone", PackedFloat32Array(0, 0, 0, 0)]
+
+[node name="Leg_R" type="Polygon2D" parent="."]
+position = Vector2(191, 183)
+color = Color(1, 1, 0.592157, 1)
+skeleton = NodePath("../Skeleton2D")
+polygon = PackedVector2Array(-101, -32, -100, 30, -75, 31, -77, -34)
+uv = PackedVector2Array(-101, -32, -100, 30, -75, 31, -77, -34)
+bones = ["root", PackedFloat32Array(0, 0, 0, 0), "root/head_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/arm_R_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_L_bone", PackedFloat32Array(0, 0, 0, 0), "root/leg_R_bone", PackedFloat32Array(0.5, 0.5, 0.5, 0.5)]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+position = Vector2(2, -1)
+
+[node name="root" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(72, 89)
+rest = Transform2D(1, 0, 0, 1, 72, 89)
+
+[node name="head_bone" type="Bone2D" parent="Skeleton2D/root"]
+position = Vector2(-2, -44)
+rest = Transform2D(1, 0, 0, 1, -2, -44)
+
+[node name="arm_L_bone" type="Bone2D" parent="Skeleton2D/root"]
+position = Vector2(-46, 0)
+rest = Transform2D(1, 0, 0, 1, -46, 0)
+
+[node name="arm_R_bone" type="Bone2D" parent="Skeleton2D/root"]
+position = Vector2(48, -5)
+scale = Vector2(1, 1)
+rest = Transform2D(1, 0, 0, 1, 48, -5)
+
+[node name="leg_L_bone" type="Bone2D" parent="Skeleton2D/root"]
+position = Vector2(-22, 66)
+rest = Transform2D(1, 0, 0, 1, -22, 66)
+
+[node name="leg_R_bone" type="Bone2D" parent="Skeleton2D/root"]
+position = Vector2(26, 64)
+rest = Transform2D(1, 0, 0, 1, 26, 64)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_mgi4i")
+}
